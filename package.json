@@ -15,7 +15,7 @@
 		"start": "wp-scripts start --webpack-copy-php"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^37.1.0"
+		"@wordpress/scripts": "^37.2.0"
 	},
 	"wp-scripts": {
 		"copyAllFiles": [
